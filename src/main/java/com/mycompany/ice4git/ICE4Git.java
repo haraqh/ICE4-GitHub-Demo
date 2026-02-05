@@ -12,5 +12,8 @@ public class ICE4Git {
 
     public static void main(String[] args) {
         System.out.println("Hello World!");
+        
+        double num =33.5;
+        String GitHub ="ice 4";
     }
 }
